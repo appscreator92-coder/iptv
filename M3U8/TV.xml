@@ -416321,251 +416321,6 @@
     <icon src="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s107455_white_360w_270h.png" />
     <icon src="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s107455_white_360w_270h.png" />
     </channel>
-  <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">DSPORTS Noticias Nite</title>
-    <desc lang="es">Cierra el día con el resumen más completo del Mundial: análisis, noticias y repercusiones de la jornada con la dupla de Julián Fernández y Martín Reich.</desc>
-    <credits>
-      <actor>Julián Fernández</actor>
-      <actor>Martín Reich</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32600835_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">DSPORTS Noticias Nite</title>
-    <desc lang="es">Cierra el día con el resumen más completo del Mundial: análisis, noticias y repercusiones de la jornada con la dupla de Julián Fernández y Martín Reich.</desc>
-    <credits>
-      <actor>Julián Fernández</actor>
-      <actor>Martín Reich</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32600835_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">DSPORTS Noticias Nite</title>
-    <desc lang="es">Cierra el día con el resumen más completo del Mundial: análisis, noticias y repercusiones de la jornada con la dupla de Julián Fernández y Martín Reich.</desc>
-    <credits>
-      <actor>Julián Fernández</actor>
-      <actor>Martín Reich</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32600835_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">DSPORTS Noticias Nite</title>
-    <desc lang="es">Cierra el día con el resumen más completo del Mundial: análisis, noticias y repercusiones de la jornada con la dupla de Julián Fernández y Martín Reich.</desc>
-    <credits>
-      <actor>Julián Fernández</actor>
-      <actor>Martín Reich</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32600835_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261218100000 +0000" stop="20261218103000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">DSPORTS Historias</title>
-    <category lang="es">Sports</category>
-    <category lang="es">Classic Sport Event</category>
-    <category lang="es">Documentary</category>
-    <category lang="es">Miniseries</category>
-    <icon src="http://dtil.tmsimg.com/assets/p24523603_b_h10_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E131</episode-num>
-    <previously-shown />
-  </programme>
-  <programme start="20261218103000 +0000" stop="20261218133000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Copa Mundial de la FIFA Catar 2022</title>
-    <desc lang="es">Final de Catar 2022. Argentina enfrenta a Francia en Lusail. El único cruce en fase eliminatoria entre ambas naciones cerró con triunfo francés (4-3) en los octavos de final de Rusia 2018. Argentina ganó en fase de grupos: 1-0 en 1930 y 2-1 en 1978.</desc>
-    <category lang="es">Sports</category>
-    <category lang="es">Soccer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p22430449_tb2_h8_av.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-    <rating system="Consejo Nacional de Televisión">
-      <value>F</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>All</value>
-    </rating>
-  </programme>
-  <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Todo en 30</title>
-    <sub-title lang="es">Coppa Italia: Napoli vs. Fiorentina</sub-title>
-    <desc lang="es">En treinta minutos repaso de los mejores eventos deportivos. Lo más destacado de fútbol, básquet, tenis y todos los eventos que se transmitan en la pantalla de DIRECTV Sports.</desc>
-    <date>2026</date>
-    <category lang="es">Series</category>
-    <category lang="es">Multi-sport event</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15284755_b_h10_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E2477</episode-num>
-    <premiere />
-  </programme>
-  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Live: DSPORTS Noticias Lite</title>
-    <desc lang="es">¡Vivimos el Mundial 24/7! Arranca cada día informado con Manu Olivari y Sol Rivas.</desc>
-    <credits>
-      <actor>Sol Rivas</actor>
-      <actor>Manuel Olivari</actor>
-    </credits>
-    <date>2024</date>
-    <category lang="es">News</category>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p28473563_b_h10_ad.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218173000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Live: De Fútbol Se Habla Así Argentina</title>
-    <desc lang="es">El debate futbolero más caliente del fútbol argentino de la mano de Toti Pasman y un gran equipo.</desc>
-    <credits>
-      <actor>Toti Pasman</actor>
-    </credits>
-    <date>2018</date>
-    <category lang="es">Soccer</category>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p28234049_b_h10_af.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261218173000 +0000" stop="20261218190000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Live: DSPORTS Noticias</title>
-    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
-    <date>2022</date>
-    <category lang="es">Sports talk</category>
-    <category lang="es">Soccer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Live: Puede Pasar</title>
-    <desc lang="es">Mucho más que resultados: el Mundial se vive con estilo propio en Puede Pasar, con la conducción de Gustavo Kuffner.</desc>
-    <credits>
-      <actor>Gustavo Kuffner</actor>
-    </credits>
-    <date>2023</date>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p23905164_b_h10_ae.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261218200000 +0000" stop="20261218213000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Live: DSPORTS Noticias Lite Tarde</title>
-    <desc lang="es">Toda la actualidad mundialista de la jornada con Emiliano Cándido y Barbi Fritzler, en vivo y desde el corazón de la Copa.</desc>
-    <credits>
-      <actor>Emiliano Cándido</actor>
-      <actor>Bárbara Fritzler</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Sports talk</category>
-    <category lang="es">News</category>
-    <category lang="es">Interview</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32393531_b_h10_aa.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261218213000 +0000" stop="20261218230000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Live: Fútbol Total</title>
-    <desc lang="es">Otra forma de sentir el Mundial: Debate, actualidad, análisis e historias que van más allá de la cancha con la conducción de Juanjo Buscalia.</desc>
-    <credits>
-      <actor>Juanjo Buscalía</actor>
-    </credits>
-    <category lang="es">Soccer</category>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p15284867_b_h10_af.jpg?w=960&amp;h=540" />
-    <premiere />
-    <rating system="USA Parental Rating">
-      <value>TVPG</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Live: El juego</title>
-    <desc lang="es">El mejor debate y análisis del fútbol argentino, junto a todas las novedades del fútbol sudamericano, de la mano de Sergio Goycochea y un gran equipo.</desc>
-    <credits>
-      <actor>Sergio Goycochea</actor>
-    </credits>
-    <date>2020</date>
-    <category lang="es">Soccer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18855336_b_h10_ab.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219013000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Live: DSPORTS Noticias Nite</title>
-    <desc lang="es">Cierra el día con el resumen más completo del Mundial: análisis, noticias y repercusiones de la jornada con la dupla de Julián Fernández y Martín Reich.</desc>
-    <credits>
-      <actor>Julián Fernández</actor>
-      <actor>Martín Reich</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32600835_b_h10_ab.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219023000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Dsports Total</title>
-    <date>2026</date>
-    <category lang="es">Special</category>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33962718_b_h10_aa.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Puro Concepto</title>
-    <desc lang="es">Todo el análisis profundo de fútbol y entrevistas a figuras relevantes del deporte.</desc>
-    <credits>
-      <actor>Juan Pablo Varsky</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Sports talk</category>
-    <category lang="es">Soccer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p13145771_b_h10_aa.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">DSPORTS Historias</title>
-    <category lang="es">Sports</category>
-    <category lang="es">Classic Sport Event</category>
-    <category lang="es">Documentary</category>
-    <category lang="es">Miniseries</category>
-    <icon src="http://dtil.tmsimg.com/assets/p24523603_b_h10_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E188</episode-num>
-    <premiere />
-  </programme>
-  <programme start="20261219033000 +0000" stop="20261219043000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">Dsports Total</title>
-    <date>2026</date>
-    <category lang="es">Special</category>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p33962718_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">DSPORTS Historias</title>
-    <category lang="es">Sports</category>
-    <category lang="es">Classic Sport Event</category>
-    <category lang="es">Documentary</category>
-    <category lang="es">Miniseries</category>
-    <icon src="http://dtil.tmsimg.com/assets/p24523603_b_h10_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E188</episode-num>
-    <previously-shown />
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
-    <title lang="es">DSPORTS Noticias Nite</title>
-    <desc lang="es">Cierra el día con el resumen más completo del Mundial: análisis, noticias y repercusiones de la jornada con la dupla de Julián Fernández y Martín Reich.</desc>
-    <credits>
-      <actor>Julián Fernández</actor>
-      <actor>Martín Reich</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p32600835_b_h10_ab.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
   <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
     <title lang="es">DSPORTS Noticias Nite</title>
     <desc lang="es">Cierra el día con el resumen más completo del Mundial: análisis, noticias y repercusiones de la jornada con la dupla de Julián Fernández y Martín Reich.</desc>
@@ -417074,9 +416829,13 @@
   </programme>
   <programme start="20261221133000 +0000" stop="20261221140000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
     <title lang="es">Todo en 30</title>
+    <sub-title lang="es">Laliga: Barcelona vs. Real Sociedad</sub-title>
     <desc lang="es">En treinta minutos repaso de los mejores eventos deportivos. Lo más destacado de fútbol, básquet, tenis y todos los eventos que se transmitan en la pantalla de DIRECTV Sports.</desc>
+    <date>2026</date>
+    <category lang="es">Series</category>
     <category lang="es">Multi-sport event</category>
     <icon src="http://dtil.tmsimg.com/assets/p15284755_b_h10_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E2479</episode-num>
     <premiere />
   </programme>
   <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
@@ -417235,299 +416994,202 @@
     <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261218050000 +0000" stop="20261218080000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="en">Professional Fighters League</title>
-    <desc lang="es">Boris Esperança se enfrenta a David Samuel en la final de peso wélter. Dwight Joseph contra Raphael Uchegbu en la final de peso gallo. Patrick Ocheme ante Hussain Al Kurdi en la final de peso semipesado. Desde el BK Arena, en Kigali, Ruanda.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Mixed martial arts</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003ZYPJK.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>18</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>18</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="en">Professional Fighters League</title>
-    <desc lang="es">Boris Esperança se enfrenta a David Samuel en la final de peso wélter. Dwight Joseph contra Raphael Uchegbu en la final de peso gallo. Patrick Ocheme ante Hussain Al Kurdi en la final de peso semipesado. Desde el BK Arena, en Kigali, Ruanda.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Mixed martial arts</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003ZYPJK.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>12</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>18</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>18</value>
-    </rating>
-    <rating system="방송통신심의위원회">
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme start="20261218090000 +0000" stop="20261218110000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Campeonato Mundial Femenino de Clubes FIVB</title>
-    <desc lang="es">Cobertura de la final del Campeonato Mundial de Clubes Femenino FIVB 2026. Desde el polideportivo Wlamir Marques, en San Pablo, Brasil.</desc>
-    <category lang="es">Sports</category>
-    <category lang="es">Playoff sports</category>
-    <category lang="es">Volleyball</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003LFJVS.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261218110000 +0000" stop="20261218113000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="en">UCI Mountain Bike World Cup</title>
-    <sub-title lang="en">Whistler</sub-title>
-    <desc lang="es">Los momentos más destacados de la ronda 13 de la Copa Mundial de Ciclismo de Montaña UCI 2026. Desde el Whistler Mountain Bike Park, en Columbia Británica, Canadá. Disputado del 25 al 27 de septiembre de 2026.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Mountain biking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p3541946_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E139</episode-num>
-    <previously-shown />
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218113000 +0000" stop="20261218133000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Campeonato Mundial de Clubes FIVB</title>
-    <desc lang="es">Fase preliminar del Grupo B en el Campeonato Mundial de Clubes FIVB 2026. Al Ahly SC se enfrenta a Sada Cruzeiro Vôlei. Desde el Arena Katowice, en Silesia, Polonia.</desc>
-    <category lang="es">Sports</category>
-    <category lang="es">Volleyball</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003KPX2S.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261218133000 +0000" stop="20261218143000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Campeonato Mundial de Ciclismo de Pista UCI</title>
-    <sub-title lang="es">Shanghai</sub-title>
-    <desc lang="es">Toda la acción del Campeonato Mundial de Ciclismo de Pista UCI 2026. Celebrado del 14 al 18 de octubre en el Velódromo de Shanghai, en China.</desc>
-    <date>2026</date>
-    <category lang="es">Series</category>
-    <category lang="es">Track cycling</category>
-    <icon src="http://dtil.tmsimg.com/assets/p28410540_i_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261218143000 +0000" stop="20261218150000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Hilos</title>
-    <sub-title lang="es">Dirk Nowitzki</sub-title>
-    <desc lang="es">La trayectoria del destacado basquetbolista alemán. Es el único en la NBA en haber jugado sus 21 años de carrera con un solo equipo, los Dallas Mavericks, con quienes ganó el campeonato en 2011.</desc>
-    <credits>
-      <actor>Juan Pablo Varsky</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Series</category>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
     <category lang="es">Sports talk</category>
-    <category lang="es">Biography</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18354533_b_h10_ad.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S4 E209</episode-num>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
     <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
   </programme>
-  <programme start="20261218150000 +0000" stop="20261218170000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Baloncesto Euroliga</title>
-    <desc lang="es">Desde el Ülker Sports Arena, en Estambul, Mármara, Turquía.</desc>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222130000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Fútbol LaLiga</title>
+    <desc lang="es">Jornada 17 de la temporada 2026-27 de LaLiga. Desde el Estadio Municipal de Riazor. El Real Madrid ha ganado los cinco últimos enfrentamientos contra el Deportivo, incluida una victoria por 7-1 en el último partido.</desc>
     <category lang="es">Sports</category>
-    <category lang="es">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003PM8RC.jpg?w=960&amp;h=540" />
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003CHE3M.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Ciclismo</title>
-    <desc lang="es">Los momentos más destacados del Criterium de Singapur 2026. Desde Marina Bay, en SIngapur. Disputado el 8 de noviembre de 2026.</desc>
-    <category lang="es">Sports</category>
-    <category lang="es">Classic Sport Event</category>
-    <category lang="es">Cycling</category>
-    <icon src="http://dtil.tmsimg.com/assets/p361949_b_h10_ar.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-    <rating system="Ministero della Cultura">
-      <value>T</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>0</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>PG</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218182500 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+  <programme start="20261222130000 +0000" stop="20261222133000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
     <title lang="es">DSPORTS Historias</title>
-    <desc lang="es">El más ganador en la historia del básquetbol argentino: 4 anillos de la NBA, una medalla de oro y bronce olímpico, una medalla de plata mundialista, campeón y MVP de la Euroliga.</desc>
     <category lang="es">Sports</category>
     <category lang="es">Classic Sport Event</category>
     <category lang="es">Documentary</category>
     <category lang="es">Miniseries</category>
     <icon src="http://dtil.tmsimg.com/assets/p24523603_b_h10_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S1 E21</episode-num>
+    <episode-num system="onscreen">S1 E188</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261218182500 +0000" stop="20261218203000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Live: Baloncesto Euroliga</title>
-    <desc lang="es">Desde el Peace and Friendship Stadium, en El Pireo, Grecia.</desc>
-    <category lang="es">Sports</category>
-    <category lang="es">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003NPFL1.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261218203000 +0000" stop="20261218230000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">UCI Copa del Mundo de Ciclocrós</title>
-    <desc lang="es">Cobertura de la tercera parada de la Copa del Mundo de Ciclocrós de la UCI 2026. Desde el Kelvingrove Park, en Glasgow, Escocia.</desc>
-    <category lang="es">Sports</category>
-    <category lang="es">Cycling</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003SXSXK.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Ciclismo de montaña</title>
-    <desc lang="es">Los momentos más destacados de las pruebas de Cross-Country Maratón (XCM) de Roc D'azur 2026. Desde Fréjus, en Provenza-Alpes-Costa Azul, Francia. Disputado el 10 de octubre de 2026.</desc>
-    <category lang="es">Sports</category>
-    <category lang="es">Classic Sport Event</category>
-    <category lang="es">Mountain biking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p445751_st_h10_ae.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Ministero della Cultura">
-      <value>T</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>0</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>6</value>
-    </rating>
-  </programme>
-  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">De ciclismo se habla así</title>
-    <desc lang="es">Programación donde se analiza y se debate toda la actualidad del ciclismo.</desc>
-    <credits>
-      <actor>Camilo Castellanos</actor>
-    </credits>
-    <date>2020</date>
-    <category lang="es">Cycling</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18756812_b_h10_ab.jpg?w=960&amp;h=540" />
-    <premiere />
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Valentina Roa</title>
-    <desc lang="es">Especial sobre Valentina Roa, ciclista de descenso en la Serie Mundial de Ciclismo de Montaña UCI, que ostenta tres títulos nacionales y dos continentales.</desc>
+  <programme start="20261222133000 +0000" stop="20261222140000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Todo en 30</title>
+    <sub-title lang="es">Laliga: Deportivo la Coruña vs. Real Madrid</sub-title>
+    <desc lang="es">En treinta minutos repaso de los mejores eventos deportivos. Lo más destacado de fútbol, básquet, tenis y todos los eventos que se transmitan en la pantalla de DIRECTV Sports.</desc>
     <date>2026</date>
-    <category lang="es">Special</category>
-    <category lang="es">Mountain biking</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34464950_b_h8_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />
-  </programme>
-  <programme start="20261219003000 +0000" stop="20261219013000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Ciclismo</title>
-    <desc lang="es">Los mejores momentos del Tour 2024 de Lidl Deutschland. Realizado del 21 al 25 de agosto de 2024.</desc>
-    <category lang="es">Sports</category>
-    <category lang="es">Cycling</category>
-    <icon src="http://dtil.tmsimg.com/assets/p361948_b_h10_ax.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
-    </rating>
-    <rating system="Australian Classification Board">
-      <value>M 15+</value>
-    </rating>
-    <rating system="Medierådet">
-      <value>A</value>
-    </rating>
-    <rating system="Krajowa Rada Radiofonii i Telewizji">
-      <value>0</value>
-    </rating>
-    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
-      <value>0</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>A</value>
-    </rating>
-    <rating system="Kijkwijzer">
-      <value>AL</value>
-    </rating>
-    <rating system="Ministero della Cultura">
-      <value>T</value>
-    </rating>
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Hilos</title>
-    <sub-title lang="es">Guillermo Coria</sub-title>
-    <desc lang="es">Número 3 del mundo en 2004, y top 10 del ranking mundial por tres temporadas consecutivas, el Mago fue uno de los tenistas más habilidosos de la historia argentina. Juan Pablo Varsky repasa su carrera y el porqué de su retiro a los 27 años.</desc>
-    <credits>
-      <actor>Juan Pablo Varsky</actor>
-    </credits>
-    <date>2022</date>
     <category lang="es">Series</category>
+    <category lang="es">Multi-sport event</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15284755_b_h10_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E2480</episode-num>
+    <premiere />
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Live: DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
     <category lang="es">Sports talk</category>
-    <category lang="es">Biography</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18354533_b_h10_ad.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S3 E5</episode-num>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Todo en 30</title>
+    <sub-title lang="es">CONMEBOL Sudamericana: Atlético Mineiro vs. Boca Juniors</sub-title>
+    <desc lang="es">En treinta minutos repaso de los mejores eventos deportivos. Lo más destacado de fútbol, básquet, tenis y todos los eventos que se transmitan en la pantalla de DIRECTV Sports.</desc>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Multi-sport event</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15284755_b_h10_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E2452</episode-num>
     <previously-shown />
-    <rating system="Canadian Parental Rating">
-      <value>G</value>
-    </rating>
-    <rating system="Régie du cinéma">
-      <value>G</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TVG</value>
+  </programme>
+  <programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Todo en 30</title>
+    <sub-title lang="es">Coppa Italia: Lazio vs. Inter</sub-title>
+    <desc lang="es">En treinta minutos repaso de los mejores eventos deportivos. Lo más destacado de fútbol, básquet, tenis y todos los eventos que se transmitan en la pantalla de DIRECTV Sports.</desc>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Multi-sport event</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15284755_b_h10_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E2277</episode-num>
+    <previously-shown />
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Especial: Enrique Macaya Márquez</title>
+    <desc lang="es">Especial sobre el periodista y comentarista deportivo Enrique Macaya Márquez, reconocido por haber cubierto 18 mundiales.</desc>
+    <date>2026</date>
+    <category lang="es">Special</category>
+    <category lang="es">Sports talk</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34792499_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222194500 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Live: DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261222194500 +0000" stop="20261222223000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Live: Supercopa de Italia</title>
+    <desc lang="es">Inter de Milán y Lazio se miden en la final de la Supercopa de Italia 2026. En su cuarto cruce en este torneo, Los Negriazules buscan repetir su último triunfo en la semifinal del 2024 ante unas Águilas que ganaron las dos finales previas.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q8MXY.jpg?w=960&amp;h=540" />
+    <premiere />
+    <rating system="Kijkwijzer">
+      <value>AL</value>
     </rating>
   </programme>
-  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">De ciclismo se habla así</title>
-    <desc lang="es">Programación donde se analiza y se debate toda la actualidad del ciclismo.</desc>
+  <programme start="20261222223000 +0000" stop="20261222233000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Live: Fútbol Total</title>
+    <desc lang="es">Otra forma de sentir el Mundial: Debate, actualidad, análisis e historias que van más allá de la cancha con la conducción de Juanjo Buscalia.</desc>
     <credits>
-      <actor>Camilo Castellanos</actor>
+      <actor>Juanjo Buscalía</actor>
     </credits>
-    <date>2020</date>
-    <category lang="es">Cycling</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18756812_b_h10_ab.jpg?w=960&amp;h=540" />
+    <category lang="es">Soccer</category>
+    <category lang="es">Sports talk</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15284867_b_h10_af.jpg?w=960&amp;h=540" />
+    <premiere />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261222233000 +0000" stop="20261223003000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Live: DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261223003000 +0000" stop="20261223030000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">Supercopa de Italia</title>
+    <desc lang="es">Inter de Milán y Lazio se miden en la final de la Supercopa de Italia 2026. En su cuarto cruce en este torneo, Los Negriazules buscan repetir su último triunfo en la semifinal del 2024 ante unas Águilas que ganaron las dos finales previas.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q8MXY.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Nairo Quintana</title>
-    <desc lang="es">Primera parte del especial sobre Nairo Quintana, reconocido por sus logros en el ciclismo, entre los que destacan sus triunfos en la Vuelta de España 2016 y el Giro de Italia 2014.</desc>
-    <date>2026</date>
-    <category lang="es">Special</category>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
     <category lang="es">Sports talk</category>
-    <category lang="es">Cycling</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34354577_b_h8_aa.jpg?w=960&amp;h=540" />
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Nairo Quintana</title>
-    <desc lang="es">Segunda parte del especial sobre Nairo Quintana, reconocido por sus logros en el ciclismo, entre los que destaca haber conseguido el segundo lugar en la clasificación individual de la UCI World Tour 2016.</desc>
-    <date>2026</date>
-    <category lang="es">Special</category>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="[SPOARHD].DSports.Argentina.HD.uy">
+    <title lang="es">DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
     <category lang="es">Sports talk</category>
-    <category lang="es">Cycling</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34354576_b_h8_aa.jpg?w=960&amp;h=540" />
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme start="20261219033000 +0000" stop="20261219063000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
@@ -417548,7 +417210,7 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261219120000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+  <programme start="20261219090000 +0000" stop="20261219113000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
     <title lang="es">UCI Copa del Mundo de Ciclocrós</title>
     <desc lang="es">Cobertura de la tercera parada de la Copa del Mundo de Ciclocrós de la UCI 2026. Desde el Kelvingrove Park, en Glasgow, Escocia.</desc>
     <category lang="es">Sports</category>
@@ -417556,21 +417218,35 @@
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003SXSXK.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Baloncesto Euroliga</title>
-    <desc lang="es">Desde el Peace and Friendship Stadium, en El Pireo, Grecia.</desc>
-    <category lang="es">Sports</category>
-    <category lang="es">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003NPFL1.jpg?w=960&amp;h=540" />
+  <programme start="20261219113000 +0000" stop="20261219123000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="en">Cro Race 2026</title>
+    <date>2026</date>
+    <category lang="en">Special</category>
+    <category lang="en">Cycling</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34224015_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="es">Baloncesto Euroliga</title>
-    <desc lang="es">Desde el Ülker Sports Arena, en Estambul, Mármara, Turquía.</desc>
+  <programme start="20261219123000 +0000" stop="20261219153000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Live: UCI Copa del Mundo de Ciclocrós</title>
+    <desc lang="es">Cobertura de la cuarta parada de la Copa del Mundo de Ciclocrós de la UCI 2026. Desde la playa de Sint-Anneke, en Amberes, Bélgica.</desc>
     <category lang="es">Sports</category>
-    <category lang="es">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003PM8RC.jpg?w=960&amp;h=540" />
+    <category lang="es">Cycling</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003SXSLY.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219160000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="en">UCI Mountain Bike World Cup</title>
+    <sub-title lang="en">Whistler</sub-title>
+    <desc lang="es">Los momentos más destacados de la ronda 13 de la Copa Mundial de Ciclismo de Montaña UCI 2026. Desde el Whistler Mountain Bike Park, en Columbia Británica, Canadá. Disputado del 25 al 27 de septiembre de 2026.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Mountain biking</category>
+    <icon src="http://dtil.tmsimg.com/assets/p3541946_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E139</episode-num>
     <previously-shown />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261219160000 +0000" stop="20261219163000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
     <title lang="en">UCI Mountain Bike World Cup</title>
@@ -417625,7 +417301,7 @@
     <title lang="es">Live: Campeonato Mundial de Clubes FIVB</title>
     <category lang="es">Sports</category>
     <category lang="es">Volleyball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10709160_b_h8_ad.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QBPJL.jpg?w=960&amp;h=540" />
     <premiere />
   </programme>
   <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
@@ -417656,7 +417332,7 @@
     <title lang="es">Campeonato Mundial de Clubes FIVB</title>
     <category lang="es">Sports</category>
     <category lang="es">Volleyball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10709160_b_h8_ad.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QBPN1.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
@@ -417671,7 +417347,7 @@
   </programme>
   <programme start="20261219223000 +0000" stop="20261220003000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
     <title lang="es">Baloncesto Euroliga</title>
-    <desc lang="es">Desde el Peace and Friendship Stadium, en El Pireo, Grecia.</desc>
+    <desc lang="es">Jornada 18 de la temporada regular de la EuroLeague 2026-27. Olympiacos Piraeus se enfrenta a Partizan. Desde el Peace and Friendship Stadium, en Atenas, Grecia.</desc>
     <category lang="es">Sports</category>
     <category lang="es">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003NPFL1.jpg?w=960&amp;h=540" />
@@ -417692,7 +417368,7 @@
     <title lang="es">Campeonato Mundial de Clubes FIVB</title>
     <category lang="es">Sports</category>
     <category lang="es">Volleyball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10709160_b_h8_ad.jpg?w=960&amp;h=540" />
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QBPJL.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
   <programme start="20261220030000 +0000" stop="20261220060000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
@@ -417946,6 +417622,7 @@
   <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
     <title lang="en">Power Slap</title>
     <desc lang="es">Cobertura de los eventos de luchas de bofetadas en Norteamérica: Power Slap.</desc>
+    <category lang="en">Sports</category>
     <category lang="en">Action sports</category>
     <icon src="http://dtil.tmsimg.com/assets/p29843653_b_h10_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
@@ -418087,6 +417764,296 @@
     <previously-shown />
   </programme>
   <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Especial: Juan Sebastián Molano</title>
+    <desc lang="es">Especial con Juan Sebastián Molano, ciclista colombiano reconocido por sus victorias en la Vuelta a España y el UAE Tour.</desc>
+    <date>2026</date>
+    <category lang="es">Special</category>
+    <category lang="es">Cycling</category>
+    <icon src="http://dtil.tmsimg.com/tvbanners/generic/generic_tvbanners_h12.png" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222030000 +0000" stop="20261222060000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="en">ONE Friday Fights 181</title>
+    <desc lang="es">Petsangwan Sor Samarngarment se enfrenta a Jomhod Por Amornlada, peso paja. Kumanthong Jitmuangnon contra Berkbarn Lookmuangpet, peso mosca. Kompikart Sor Tawanrung ante Marley Zwanenberg, peso ligero. Desde el Lumpini Boxing Stadium, en Bangkok.</desc>
+    <category lang="en">Mixed martial arts</category>
+    <category lang="en">Martial arts</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34590545_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Ciclismo</title>
+    <desc lang="es">Cobertura de la undécima edición del Critérium de Saitama 2025. Desde Kanto, en Japón. Los mejores ciclistas se enfrentan, con la participación de Jonas Vingegaard y Jonathan Milan.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Cycling</category>
+    <icon src="http://dtil.tmsimg.com/assets/p361948_b_h10_ax.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Medierådet">
+      <value>A</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>0</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>0</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+    <rating system="Ministero della Cultura">
+      <value>T</value>
+    </rating>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222090000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="en">Power Slap</title>
+    <desc lang="es">Cobertura de los eventos de luchas de bofetadas en Norteamérica: Power Slap.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Action sports</category>
+    <icon src="http://dtil.tmsimg.com/assets/p29843653_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Kijkwijzer">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222093000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="en">UCI Mountain Bike World Cup</title>
+    <sub-title lang="en">Soldier Hollow</sub-title>
+    <desc lang="es">Los momentos más destacados de la duodécima ronda de la Copa Mundial de Ciclismo de Montaña UCI 2026. Desde Soldier Hollow, en Utah, Estados Unidos. Disputado del 19 al 21 de septiembre del 2026.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Mountain biking</category>
+    <icon src="http://dtil.tmsimg.com/assets/p3541946_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E138</episode-num>
+    <previously-shown />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261222093000 +0000" stop="20261222103000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Ciclismo</title>
+    <desc lang="es">Los mejores momentos del Tour 2024 de Lidl Deutschland. Realizado del 21 al 25 de agosto de 2024.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Cycling</category>
+    <icon src="http://dtil.tmsimg.com/assets/p361948_b_h10_ax.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>M 15+</value>
+    </rating>
+    <rating system="Medierådet">
+      <value>A</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>0</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>0</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+    <rating system="Ministero della Cultura">
+      <value>T</value>
+    </rating>
+  </programme>
+  <programme start="20261222103000 +0000" stop="20261222123000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Ciclismo UCI ProSeries</title>
+    <desc lang="es">Cobertura de la segunda división de la élite masculina del ciclismo en carretera.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Cycling</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003RSYNN.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222123000 +0000" stop="20261222133000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Ciclismo</title>
+    <desc lang="es">Los momentos más destacados del Criterium de Singapur 2026. Desde Marina Bay, en SIngapur. Disputado el 8 de noviembre de 2026.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Classic Sport Event</category>
+    <category lang="es">Cycling</category>
+    <icon src="http://dtil.tmsimg.com/assets/p361949_b_h10_ar.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>0</value>
+    </rating>
+    <rating system="Ministero della Cultura">
+      <value>T</value>
+    </rating>
+    <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>0</value>
+    </rating>
+    <rating system="Australian Classification Board">
+      <value>PG</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme start="20261222133000 +0000" stop="20261222160000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Voleibol masculino</title>
+    <desc lang="es">Cobertura de la final de la Supercopa de Italia de Voleibol 2026. Desde el PalaTrieste, en Trieste, Italia.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Volleyball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p3610039_b_h8_as.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>0</value>
+    </rating>
+    <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+    <rating system="Mediakasvatus- ja kuvaohjelmayksikkö">
+      <value>S</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Copa Mundial BMX Freestyle UCI</title>
+    <sub-title lang="es">Sakai</sub-title>
+    <desc lang="es">Los momentos más destacados de la ronda 4 de la Copa del Mundo UCI de BMX Freestyle 2026 en Sakai. Desde el Sakai Urban Sports Park, en Osaka, Japón. Disputado del 26 al 30 de noviembre de 2026.</desc>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Bicycle</category>
+    <icon src="http://dtil.tmsimg.com/assets/p17564972_st_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+  </programme>
+  <programme start="20261222163000 +0000" stop="20261222165500 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">DSPORTS Historias</title>
+    <desc lang="es">El más ganador en la historia del básquetbol argentino: 4 anillos de la NBA, una medalla de oro y bronce olímpico, una medalla de plata mundialista, campeón y MVP de la Euroliga.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Classic Sport Event</category>
+    <category lang="es">Documentary</category>
+    <category lang="es">Miniseries</category>
+    <icon src="http://dtil.tmsimg.com/assets/p24523603_b_h10_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E21</episode-num>
+    <previously-shown />
+  </programme>
+  <programme start="20261222165500 +0000" stop="20261222190000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Live: Baloncesto Euroliga</title>
+    <desc lang="es">Desde el Basketbol Gelisim Merkezi, en Estambul, Turquía.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003PJW95.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222191500 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="en">LaLiga Free Tour</title>
+    <sub-title lang="en">Etta Eyong</sub-title>
+    <desc lang="es">El delantero camerunés Etta Eyong narra lo que significa para él la ciudad de Valencia.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Sports talk</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34080663_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222191500 +0000" stop="20261222192500 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Filler</title>
+    <sub-title lang="es">EuroLeague: Shane Larkin</sub-title>
+    <desc lang="es">Perfil y trayectoria del jugador del Anadolu Efes Estambul, equipo con el que fue campeón de la EuroLeague en 2021 y 2022. Es parte de los 25 mejores de la liga en 2025.</desc>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Soccer</category>
+    <category lang="es">History</category>
+    <icon src="http://dtil.tmsimg.com/assets/p30868132_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261222192500 +0000" stop="20261222213000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Live: Baloncesto Euroliga</title>
+    <desc lang="es">Desde el Paladozza, en Bolonia, Italia.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003PM30H.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261222213000 +0000" stop="20261222223000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Live: DSPORTS Básquet</title>
+    <desc lang="es">Un programa dedicado a informar, analizar y debatir todo acerca del mundo de la pelota naranja.</desc>
+    <credits>
+      <actor>Carlos Altamirano</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p24551730_b_h10_ab.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Todo en 30</title>
+    <sub-title lang="es">Agostina Hein</sub-title>
+    <desc lang="es">En treinta minutos repaso de los mejores eventos deportivos. Lo más destacado de fútbol, básquet, tenis y todos los eventos que se transmitan en la pantalla de DIRECTV Sports.</desc>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Multi-sport event</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15284755_b_h10_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E2472</episode-num>
+    <previously-shown />
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261222233000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="en">UCI Mountain Bike World Cup</title>
+    <sub-title lang="en">Whistler</sub-title>
+    <desc lang="es">Los momentos más destacados de la ronda 13 de la Copa Mundial de Ciclismo de Montaña UCI 2026. Desde el Whistler Mountain Bike Park, en Columbia Británica, Canadá. Disputado del 25 al 27 de septiembre de 2026.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Mountain biking</category>
+    <icon src="http://dtil.tmsimg.com/assets/p3541946_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E139</episode-num>
+    <previously-shown />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Valentina Roa</title>
+    <desc lang="es">Especial sobre Valentina Roa, ciclista de descenso en la Serie Mundial de Ciclismo de Montaña UCI, que ostenta tres títulos nacionales y dos continentales.</desc>
+    <date>2026</date>
+    <category lang="es">Special</category>
+    <category lang="es">Mountain biking</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34464950_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">DSPORTS Básquet</title>
+    <desc lang="es">Un programa dedicado a informar, analizar y debatir todo acerca del mundo de la pelota naranja.</desc>
+    <credits>
+      <actor>Carlos Altamirano</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p24551730_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">DSPORTS Noticias</title>
+    <desc lang="es">El noticiero más completo de la región con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2022</date>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23358608_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
     <title lang="es">Fútbol Total</title>
     <desc lang="es">Otra forma de sentir el Mundial: Debate, actualidad, análisis e historias que van más allá de la cancha con la conducción de Juanjo Buscalia.</desc>
     <credits>
@@ -418103,13 +418070,48 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261222030000 +0000" stop="20261222060000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
-    <title lang="en">ONE Friday Fights 181</title>
-    <desc lang="es">Petsangwan Sor Samarngarment se enfrenta a Jomhod Por Amornlada, peso paja. Kumanthong Jitmuangnon contra Berkbarn Lookmuangpet, peso mosca. Kompikart Sor Tawanrung ante Marley Zwanenberg, peso ligero. Desde el Lumpini Boxing Stadium, en Bangkok.</desc>
-    <category lang="en">Mixed martial arts</category>
-    <category lang="en">Martial arts</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34590545_b_h10_aa.jpg?w=960&amp;h=540" />
+  <programme start="20261223030000 +0000" stop="20261223050000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Baloncesto Euroliga</title>
+    <desc lang="es">Desde el Paladozza, en Bolonia, Italia.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003PM30H.jpg?w=960&amp;h=540" />
     <previously-shown />
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="es">Hilos</title>
+    <sub-title lang="es">Pat Riley</sub-title>
+    <desc lang="es">La trayectoria del destacado exjugador, extécnico y ejecutivo de la NBA. Referente del baloncesto y multicampeón con Los Angeles Lakers y campeón con Miami Heat.</desc>
+    <credits>
+      <actor>Juan Pablo Varsky</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Sports talk</category>
+    <category lang="es">Biography</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18354533_b_h10_ad.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S4 E221</episode-num>
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVG</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>G</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223070000 +0000" channel="[SPOPLH].DSports.+.HD.uy">
+    <title lang="en">Power Slap</title>
+    <desc lang="es">Logan Greenhalgh se enfrenta a Luke Simonds por el título semipesado. Zakir Naimanbayev contra Wes Mena, peso pesado. Brandon Rhodes frente a Zach Zane, peso wélter. Desde The Venue, en Riad, Arabia Saudita.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Action sports</category>
+    <icon src="http://dtil.tmsimg.com/assets/p29843653_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Kijkwijzer">
+      <value>12</value>
+    </rating>
   </programme>
   <channel id="WPIX-DT.us_locals1">
     <icon src="https://i.gyazo.com/afd5b481b327d204087dfde6a7741f9d.png" />
