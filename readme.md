@@ -1,6 +1,6 @@
-## Base Log @ 2026-12-20 14:44 UTC
+## Base Log @ 2026-12-20 23:46 UTC
 
-### ✅ Working Streams: 39<br>❌ Dead Streams: 113
+### ✅ Working Streams: 38<br>❌ Dead Streams: 114
 
 | Channel | Error (Code) | Link |
 | ------- | ------------ | ---- |
@@ -12,6 +12,7 @@
 | Aspire | cURL Error (28) | `http://206.212.244.63/10/index.m3u8` |
 | BBC One | HTTP Error (403) | `http://193.239.186.231/BBC1/index.m3u8` |
 | BET | cURL Error (28) | `http://206.212.244.63/16/index.m3u8` |
+| Bounce TV | cURL Error (28) | `http://23.237.104.106:8080/USA_BOUNCE/index.m3u8` |
 | Bravo TV | cURL Error (28) | `http://206.212.244.63/26/index.m3u8` |
 | C-SPAN | HTTP Error (401) | `http://s.rocketdns.info:8080/live/monstercable/Dq6jjknxCr/92792.ts` |
 | CBS Sports Golazo Network | HTTP Error (404) | `https://dai.google.com/linear/hls/event/GxrCGmwST0ixsrc_QgB6qw/master.m3u8` |
