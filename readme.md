@@ -1,6 +1,6 @@
-## Base Log @ 2026-12-22 16:03 UTC
+## Base Log @ 2026-12-23 00:38 UTC
 
-### ✅ Working Streams: 38<br>❌ Dead Streams: 114
+### ✅ Working Streams: 39<br>❌ Dead Streams: 113
 
 | Channel | Error (Code) | Link |
 | ------- | ------------ | ---- |
@@ -67,7 +67,6 @@
 | MLB Network | HTTP Error (401) | `http://s.rocketdns.info:8080/live/monstercable/Dq6jjknxCr/3661.ts` |
 | MSG | HTTP Error (404) | `http://23.237.104.106:8080/USA_MSG/index.m3u8` |
 | MSNBC | cURL Error (28) | `http://206.212.244.63/114/index.m3u8` |
-| MTV | cURL Error (28) | `http://23.237.104.106:8080/USA_MTV/index.m3u8` |
 | Marquee Sports Network | HTTP Error (401) | `http://s.rocketdns.info:8080/live/monstercable/Dq6jjknxCr/55178.ts` |
 | MotorTrend TV | cURL Error (28) | `http://206.212.244.63/113/index.m3u8` |
 | NBC Sports Bay Area | HTTP Error (401) | `http://s.rocketdns.info:8080/live/monstercable/Dq6jjknxCr/2436.ts` |
